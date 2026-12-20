@@ -18,7 +18,7 @@
 
 > The results of this system are guidance only and are **not** an official appraisal by a licensed valuation expert.
 
----
+----
 
 ## Overview
 The system estimates the unit land value (TL/m²) of land parcels (arsa / tarla) in **Silivri district, İstanbul**.
