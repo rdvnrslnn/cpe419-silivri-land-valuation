@@ -10,4 +10,4 @@ DISCLAIMER = ("Bu sistemin sonuçları yalnızca yol gösterici niteliktedir; li
               "tarafından yapılmış resmi bir ekspertiz/değerleme değildir.")
 FAIR_BAND = 0.15  # ±15 %
 DOI = "10.5281/zenodo.25233912"
-REPO_URL = "https://github.com/rdvnrslnn/cme434-silivri-land-valuation"
+REPO_URL = "https://github.com/rdvnrslnn/cpe419-silivri-land-valuation"
