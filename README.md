@@ -2,7 +2,7 @@
 
 # A GIS and ML-Based Land Parcel Valuation System for Decision Support – Silivri, İstanbul
 
-**Course:** CME434 Geographic Information Systems, Department of Computer Engineering, Karabük University
+**Course:** CPE419 Geographic Information Systems, Department of Computer Engineering, Karabük University
 **Supervisor:** Dr. Öğr. Üyesi Sohaib K. M. Abujayyab
 
 **Group members**

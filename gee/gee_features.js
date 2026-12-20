@@ -1,4 +1,4 @@
-// CME434 – Silivri arsa değerleme: GEE özellik çıkarma scripti
+// CPE419 – Silivri arsa değerleme: GEE özellik çıkarma scripti
 // Kullanım: code.earthengine.google.com -> yeni script -> yapıştır -> Run.
 // Çıktılar (Tasks sekmesinden RUN): gee_features.csv (nokta özellikleri) ve backend için raster katmanları (GeoTIFF).
 
