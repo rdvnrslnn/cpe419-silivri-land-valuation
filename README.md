@@ -83,5 +83,14 @@ Following the course rules, listing URLs and İlan No are **not** published: the
 anonymous IDs (P001…P337); the original IDs and URLs are in the private report appendix.
 OpenStreetMap data © OpenStreetMap contributors (ODbL).
 
+## Data Quality and Limitations
+
+- A total of 339 land listings were collected manually. After data cleaning, 337 listings were retained for model development.
+- KAKS (Emsal) and Gabari information was missing for most listings and was therefore excluded from the model.
+- Approximately 75% of the dataset consists of agricultural land (tarla), which may limit prediction reliability for other zoning categories.
+- Listing prices represent asking prices rather than actual transaction prices.
+- Coordinates obtained from listing maps may contain positional inaccuracies.
+- The data collection period covers only one month, limiting the analysis of long-term price trends.
+
 ## Citation
 Kılıç, B. C., Arslan, R., & Aydoğan, O. (2026). *A GIS and ML-Based Land Parcel Valuation System for Decision Support – Silivri, İstanbul* (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25233912
