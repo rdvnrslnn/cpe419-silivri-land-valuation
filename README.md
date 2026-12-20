@@ -1,4 +1,4 @@
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25233912.svg)](https://doi.org/10.5281/zenodo.25233912)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25454659.svg)](https://doi.org/10.5281/zenodo.25454659)
 
 # A GIS and ML-Based Land Parcel Valuation System for Decision Support – Silivri, İstanbul
 
@@ -14,7 +14,7 @@
 | Ozan Aydoğan | 2210213271 |
 
 **Hosted system:** https://silivri-arsa-degerleme.streamlit.app
-**Zenodo DOI:** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25233912.svg)](https://doi.org/10.5281/zenodo.25233912)
+**Zenodo DOI:** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25454659.svg)](https://doi.org/10.5281/zenodo.25454659)
 
 > The results of this system are guidance only and are **not** an official appraisal by a licensed valuation expert.
 
@@ -93,4 +93,4 @@ OpenStreetMap data © OpenStreetMap contributors (ODbL).
 - The data collection period covers only one month, limiting the analysis of long-term price trends.
 
 ## Citation
-Kılıç, B. C., Arslan, R., & Aydoğan, O. (2026). *A GIS and ML-Based Land Parcel Valuation System for Decision Support – Silivri, İstanbul* (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25233912
+Kılıç, B. C., Arslan, R., & Aydoğan, O. (2026). *A GIS and ML-Based Land Parcel Valuation System for Decision Support – Silivri, İstanbul* (v1.0.1). Zenodo. https://doi.org/10.5281/zenodo.25454659
